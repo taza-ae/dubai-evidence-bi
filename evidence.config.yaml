@@ -1,0 +1,12 @@
+appearance:
+  default: light
+  switcher: true
+
+deployment:
+  basePath: /dubai-evidence-bi
+
+plugins:
+  components:
+    "@evidence-dev/core-components": {}
+  datasources:
+    "@evidence-dev/csv": {}

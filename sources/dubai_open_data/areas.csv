@@ -1,0 +1,27 @@
+area,rank_net,rank_gross,gross_yield_pct,net_yield_pct,service_charge_drag_points,service_charge_share_of_rent_pct,service_charge_median_aed_sqft,service_charge_p25_aed_sqft,service_charge_p75_aed_sqft,price_aed_sqft,rent_aed_sqft,buildings,building_size_pairs,sales,rental_contracts,building_net_p25_pct,building_net_median_pct,building_net_p75_pct,period,taza_url
+Dubai Silicon Oasis,1,1,8.48,7.01,1.48,17.7,13.79,12.27,14.55,948,79.9,43,56,652,2165,6.09,6.74,7.17,2025-12-01/2026-11-30,https://taza.ae/dubai/dubai-silicon-oasis/
+Dubai Studio City,2,6,8.25,6.96,1.29,16.1,18.1,17.52,19.05,1411,116.3,6,11,306,930,6.36,6.58,6.98,2025-12-01/2026-11-30,https://taza.ae/dubai/dubai-studio-city/
+Production City,3,2,8.46,6.83,1.63,20.1,16.2,15.42,18.92,1025,85.3,14,30,693,2383,5.74,6.31,7.1,2025-12-01/2026-11-30,https://taza.ae/dubai/production-city/
+Dubailand Residence Complex,4,3,8.41,6.77,1.64,20.0,13.89,12.0,16.55,868,72.3,11,19,420,1257,5.57,6.49,6.95,2025-12-01/2026-11-30,https://taza.ae/dubai/dubailand-residence-complex/
+Dubai Sports City,5,4,8.34,6.75,1.59,19.3,15.66,13.75,16.56,1009,82.6,35,60,646,2551,6.39,6.8,7.14,2025-12-01/2026-11-30,https://taza.ae/dubai/dubai-sports-city/
+International City 3,6,7,8.23,6.68,1.55,19.0,13.7,11.86,15.3,918,75.0,10,11,86,207,5.92,6.58,7.24,2025-12-01/2026-11-30,https://taza.ae/dubai/international-city-3/
+Jumeirah Village Triangle,7,8,8.01,6.6,1.41,17.7,18.55,16.16,19.78,1262,101.0,12,16,228,774,5.95,6.12,6.7,2025-12-01/2026-11-30,https://taza.ae/dubai/jumeirah-village-triangle/
+International City,8,5,8.31,6.58,1.72,21.0,12.22,11.03,13.08,723,60.1,10,11,93,235,5.74,6.56,7.49,2025-12-01/2026-11-30,https://taza.ae/dubai/international-city/
+Arjan,9,10,7.75,6.58,1.17,15.3,16.01,13.71,18.38,1416,109.5,39,69,901,3663,6.07,6.39,6.68,2025-12-01/2026-11-30,https://taza.ae/dubai/arjan/
+Liwan,10,9,7.99,6.49,1.5,19.4,12.94,11.79,14.77,1047,82.9,17,21,261,527,6.18,7.0,7.65,2025-12-01/2026-11-30,https://taza.ae/dubai/liwan/
+Al Furjan,11,12,7.46,6.38,1.08,15.0,14.11,13.2,15.51,1379,102.4,22,36,330,1416,5.49,5.89,6.7,2025-12-01/2026-11-30,https://taza.ae/dubai/al-furjan/
+Jumeirah Village Circle,12,14,7.43,6.15,1.28,17.4,16.72,14.8,18.78,1372,100.7,110,179,2599,9433,5.69,6.17,6.75,2025-12-01/2026-11-30,https://taza.ae/dubai/jumeirah-village-circle/
+Meydan One,13,17,7.04,6.04,1.01,14.4,19.83,19.07,20.96,1953,136.6,43,55,506,3016,5.85,6.14,6.32,2025-12-01/2026-11-30,https://taza.ae/dubai/meydan-one/
+Majan,14,15,7.32,5.97,1.35,18.2,15.01,12.82,16.26,1110,80.5,11,18,197,374,5.21,5.43,6.3,2025-12-01/2026-11-30,https://taza.ae/dubai/majan/
+Dubai South Residential District,15,11,7.47,5.96,1.51,21.0,17.7,15.83,19.35,1114,83.5,9,17,260,1029,5.62,5.97,6.11,2025-12-01/2026-11-30,https://taza.ae/dubai/dubai-south-residential-district/
+Town Square,16,16,7.13,5.9,1.23,17.4,15.99,15.42,17.52,1344,95.9,10,26,511,1338,5.54,5.81,6.04,2025-12-01/2026-11-30,https://taza.ae/dubai/town-square/
+DAMAC Hills,17,13,7.44,5.85,1.59,21.3,16.62,15.8,19.62,1371,101.5,7,12,256,1020,5.7,6.28,6.49,2025-12-01/2026-11-30,https://taza.ae/dubai/damac-hills/
+Jumeirah Lakes Towers,18,18,6.9,5.8,1.1,16.3,16.42,14.74,17.67,1546,106.5,33,57,530,2923,5.33,5.66,6.0,2025-12-01/2026-11-30,https://taza.ae/dubai/jumeirah-lakes-towers/
+Dubai Healthcare City 2,19,19,6.74,5.63,1.11,17.2,17.69,17.02,19.43,1656,110.4,6,11,137,785,5.53,5.74,5.94,2025-12-01/2026-11-30,https://taza.ae/dubai/dubai-healthcare-city-2/
+Sobha Hartland,20,21,6.27,5.47,0.8,13.2,16.98,15.25,18.64,2084,131.0,15,29,442,1729,5.01,5.37,5.68,2025-12-01/2026-11-30,https://taza.ae/dubai/sobha-hartland/
+Business Bay,21,20,6.49,5.37,1.12,17.0,19.45,16.75,22.27,1994,128.2,50,86,1322,6360,5.03,5.38,5.77,2025-12-01/2026-11-30,https://taza.ae/dubai/business-bay/
+Dubai Hills Estate,22,22,6.06,5.16,0.91,14.3,21.04,18.66,23.67,2352,142.3,14,32,419,1859,5.01,5.19,5.55,2025-12-01/2026-11-30,https://taza.ae/dubai/dubai-hills-estate/
+Dubai Marina,23,23,5.84,4.92,0.93,15.7,16.28,15.08,18.7,1933,110.9,41,75,783,3817,4.46,4.85,5.18,2025-12-01/2026-11-30,https://taza.ae/dubai/dubai-marina/
+Dubai Creek Harbour,24,24,5.4,4.61,0.79,14.6,19.57,17.45,21.57,2362,127.3,14,39,530,1892,4.54,4.6,4.69,2025-12-01/2026-11-30,https://taza.ae/dubai/dubai-creek-harbour/
+Downtown Dubai,25,25,5.29,4.54,0.75,13.5,19.45,17.3,21.49,2667,138.1,19,45,661,2932,4.36,4.51,4.63,2025-12-01/2026-11-30,https://taza.ae/dubai/downtown-dubai/
+Palm Jumeirah,26,26,4.96,3.92,1.04,20.9,22.84,16.86,27.68,2318,113.8,8,17,203,683,3.48,4.13,4.25,2025-12-01/2026-11-30,https://taza.ae/dubai/palm-jumeirah/

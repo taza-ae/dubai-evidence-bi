@@ -1,0 +1,19 @@
+{
+  "name": "dubai-evidence-bi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Evidence.dev SQL + Markdown BI report over Dubai open real estate, rental yields, price indices, and coastline datasets by Taza.",
+  "scripts": {
+    "dev": "evidence dev",
+    "sources": "evidence sources",
+    "build": "evidence build",
+    "build:strict": "evidence build --strict",
+    "preview": "evidence preview"
+  },
+  "dependencies": {
+    "@evidence-dev/core-components": "^5.4.2",
+    "@evidence-dev/csv": "^1.0.16",
+    "@evidence-dev/evidence": "^40.1.8"
+  }
+}
