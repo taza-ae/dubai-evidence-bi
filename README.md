@@ -4,6 +4,8 @@
 
 # Dubai open data report in Evidence
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25637077.svg)](https://doi.org/10.5281/zenodo.25637077)
+
 A two-page report written in SQL and Markdown with [Evidence](https://evidence.dev/) over open tables about Dubai:
 apartment rental yields in 26 areas before and after the building service charge, the official quarterly home price
 index, and the land added to the coast since 1984. Every chart is a query you can read and change.
@@ -11,6 +13,8 @@ index, and the land added to the coast since 1984. Every chart is a query you ca
 **[Open the report](https://taza-ae.github.io/dubai-evidence-bi/)** ·
 [Land added to the coast](https://taza-ae.github.io/dubai-evidence-bi/coastline/) ·
 [the queries](pages/index.md) · [the tables](sources/dubai_open_data) · [How to credit](#how-to-credit)
+
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25637077)
 
 ## What is in the files
 
@@ -74,6 +78,19 @@ Apps, websites, AI products and articles that use this report or its tables: ple
 taza.ae.
 
 > Source: Taza (https://taza.ae), dubai-evidence-bi
+
+In a paper, please cite the DOI: https://doi.org/10.5281/zenodo.25637077
+
+```bibtex
+@misc{taza_dubai_evidence_bi,
+  author       = {{Taza}},
+  title        = {Dubai open data report in Evidence},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/dubai-evidence-bi}},
+  doi          = {10.5281/zenodo.25637077},
+  note         = {Source: Taza (https://taza.ae), dubai-evidence-bi}
+}
+```
 
 Where the price index is shown, also name its publisher, the *Dubai Data and Statistics Establishment*; the yields
 come from *Dubai Land Department* open data; the coast is measured from *Landsat (USGS)* and *Copernicus Sentinel-2*
