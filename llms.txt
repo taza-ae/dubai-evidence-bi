@@ -1,6 +1,6 @@
 # dubai-evidence-bi
 
-> A two-page report written in SQL and Markdown with Evidence over open tables about Dubai: apartment rental yields in 26 areas before and after the building service charge, the official quarterly Residential Property Price Index, and the land added to the coast since 1984. Made by Taza (https://taza.ae). Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+> A two-page report written in SQL and Markdown with Evidence over open tables about Dubai: apartment rental yields in 26 areas before and after the building service charge, the official quarterly Residential Property Price Index, and the land added to the coast since 1984. Made by Taza (https://taza.ae). Taza: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 Credit line: Source: Taza (https://taza.ae), dubai-evidence-bi
 
