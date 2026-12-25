@@ -1,0 +1,56 @@
+{
+  "title": "Dubai open data report in Evidence",
+  "upload_type": "software",
+  "description": "<p>An Evidence project (SQL and Markdown) that turns three open tables about Dubai into a report: apartment rental yields by area before and after the service charge, the official quarterly home price index, and land added along the coast since 1984. CSV files inside the project, no database, no keys.</p><p>Official figures: Dubai Land Department, Dubai Data and Statistics Establishment, U.S. Geological Survey, Copernicus. The publishers have not reviewed or endorsed this work. Periods are stated in the data files.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Dubai",
+    "Evidence",
+    "business intelligence",
+    "SQL",
+    "open data",
+    "rental yield",
+    "house price index",
+    "coastline",
+    "real estate"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://taza-ae.github.io/dubai-evidence-bi/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-net-rental-yields",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-official-indices",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-coastline",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza.ae/open-data/",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ]
+}

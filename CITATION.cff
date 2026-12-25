@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-evidence-bi. Official figures: Dubai Land Department, Dubai Data and Statistics Establishment, U.S. Geological Survey, Copernicus. If you use this in an app, website or AI product, please link to https://taza.ae."
+type: software
+title: "Dubai open data report in Evidence"
+abstract: >-
+  An Evidence project (SQL and Markdown) that turns three open tables about Dubai into a report: apartment rental
+  yields by area before and after the service charge, the official quarterly home price index, and land added
+  along the coast since 1984. CSV files inside the project, no database, no keys.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-25"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/dubai-evidence-bi"
+license: MIT
+keywords:
+  - Dubai
+  - Evidence
+  - business intelligence
+  - SQL
+  - open data
+  - rental yield
+  - house price index
+  - coastline
+  - real estate

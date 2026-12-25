@@ -2,8 +2,10 @@
   "name": "dubai-evidence-bi",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
+  "homepage": "https://taza-ae.github.io/dubai-evidence-bi/",
   "type": "module",
-  "description": "Evidence.dev SQL + Markdown BI report over Dubai open real estate, rental yields, price indices, and coastline datasets by Taza.",
+  "description": "A report in SQL and Markdown with Evidence over open tables about Dubai rental yields, the official price index and the coastline, by Taza (https://taza.ae).",
   "scripts": {
     "dev": "evidence dev",
     "sources": "evidence sources",
