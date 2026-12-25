@@ -1,0 +1,1 @@
+[{"name":"period","evidenceType":"string","typeFidelity":"precise"},{"name":"period_start","evidenceType":"date","typeFidelity":"precise"},{"name":"rppi_all","evidenceType":"number","typeFidelity":"precise"},{"name":"rppi_flats","evidenceType":"number","typeFidelity":"precise"},{"name":"rppi_villas","evidenceType":"number","typeFidelity":"precise"}]
