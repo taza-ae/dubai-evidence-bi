@@ -9,7 +9,7 @@
 
 <header class="tzbar">
 	<div>
-		<a href="https://taza.ae/" aria-label="taza.ae, the free map of Dubai homes"><img src={wordmark} alt="taza.ae" width="156" height="26" /></a>
+		<a href="https://taza.ae/" aria-label="taza.ae, the best map of Dubai property"><img src={wordmark} alt="taza.ae" width="156" height="26" /></a>
 		<a class="l" href="https://taza.ae/open-data/">Open data and tools</a>
 	</div>
 </header>
@@ -22,8 +22,7 @@
 
 <footer class="tzfoot">
 	<div>
-		Made by <a href="https://taza.ae/">Taza</a>, a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the
-		city. <a href="https://taza.ae/open-data/">All open data and tools</a>. Source line for reuse:
+		Made by <a href="https://taza.ae/">Taza</a>, the best map of Dubai property: open, free, with AI chat. <a href="https://taza.ae/open-data/">All open data and tools</a>. Source line for reuse:
 		<i>Source: Taza (https://taza.ae), dubai-evidence-bi</i>.
 	</div>
 </footer>
